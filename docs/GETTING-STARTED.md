@@ -100,6 +100,8 @@ Use more than one channel. Job boards are a discovery tool, not a strategy on th
 - **Job boards and public feeds.** The helper supports Remotive, Remote OK, We Work Remotely, and Himalayas. It is intended as a starting point, not a complete source list.
 - **Recruiters** who work with employers you can verify.
 
+See [Where to find jobs](JOB-SOURCES.md) for a directory of example sources and search tips.
+
 For each opportunity, capture the role, employer, source, listing URL, official application URL, location, work arrangement, date found, and a link to the original listing. Put it in `applications.csv` before or while you apply.
 
 Check the [job verification checklist](../templates/job-verification-checklist.md) before spending time on an application. Prefer postings with a named employer, a live official application page, clear responsibilities, and a process that does not ask for money or sensitive documents up front.

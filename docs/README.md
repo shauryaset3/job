@@ -6,6 +6,7 @@ Start with [Getting started](GETTING-STARTED.md). The rest of the documentation 
 |---|---|
 | [Getting started](GETTING-STARTED.md) | Set up your private working files and run your first job-search cycle |
 | [Job search playbook](JOB-SEARCH-PLAYBOOK.md) | Improve your targeting, resume, outreach, interviews, and offers |
+| [Where to find jobs](JOB-SOURCES.md) | Find useful boards, remote feeds, and employer sources |
 | [Plan of action](PLAN-OF-ACTION.md) | Follow a structured 90-day plan with weekly habits and metrics |
 | [Automation guide](AUTOMATION.md) | Understand the discovery-to-application pipeline and how bots should behave |
 | [Security and privacy](SECURITY-AND-PRIVACY.md) | Keep personal data out of Git and recognize common job scams |

@@ -12,6 +12,7 @@ This repository is a community resource, not a recruiter or employer. Listings a
 |---|---|
 | Set up and use the toolkit step by step | [Getting started](docs/GETTING-STARTED.md) |
 | Improve how you search, apply, interview, and negotiate | [Job search playbook](docs/JOB-SEARCH-PLAYBOOK.md) |
+| Find job boards, remote feeds, and employer sources | [Where to find jobs](docs/JOB-SOURCES.md) |
 | Follow a structured 90-day plan | [Plan of action](docs/PLAN-OF-ACTION.md) |
 | Understand how job-search automation works | [Automation guide](docs/AUTOMATION.md) |
 | Protect your personal data and avoid scams | [Security and privacy](docs/SECURITY-AND-PRIVACY.md) |

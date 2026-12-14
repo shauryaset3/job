@@ -112,6 +112,8 @@ For each employer, note: why you want to work there, a plausible role, a person 
 
 Use several channels so you are not dependent on one source.
 
+A directory of example sources is in [Where to find jobs](JOB-SOURCES.md). Prefer a small number of sources you check consistently over a long list you never revisit.
+
 | Channel | Strength | Watch out for |
 |---|---|---|
 | Employer careers pages | Official, current, direct application | Time-consuming to check manually |
