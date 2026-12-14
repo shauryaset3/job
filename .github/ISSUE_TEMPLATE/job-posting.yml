@@ -88,3 +88,15 @@ body:
       placeholder: YYYY-MM-DD
     validations:
       required: false
+  - type: checkboxes
+    id: verification
+    attributes:
+      label: Verification
+      description: Confirm these checks before submitting the issue.
+      options:
+        - label: I checked the official application link and it was live on the date above.
+          required: true
+        - label: The application link is on the employer's domain or an official system linked from the employer's careers page.
+          required: true
+        - label: This issue does not contain applicant personal data, credentials, or confidential recruiter material.
+          required: true

@@ -10,38 +10,79 @@
 - City / country:
 - Professional profile URL (optional):
 - Portfolio or work samples (optional):
+- Preferred contact method and times:
 
 ## Job preferences
 
-- Target roles:
-- Preferred locations:
+- Primary target role families:
+- Stretch role family (optional):
+- Seniority:
+- Preferred locations / countries I can work from:
 - Remote / hybrid / on-site:
-- Employment type:
+- Timezone and overlap I can offer:
+- Employment type (full-time, part-time, contract, internship, freelance):
 - Availability / notice period:
-- Salary expectations (optional; consider sharing directly with employers):
+- Compensation floor and target (local currency; consider total compensation):
+- Industries or missions I prefer:
+- Deal-breakers:
+- Priority level of the search (hours per week):
 
 ## Summary
 
-<!-- Write a short, role-specific summary. Avoid sensitive personal details. -->
+<!-- Write a short, role-specific summary. Avoid sensitive personal details and unsupported claims. -->
 
 ## Skills
 
--
+- Core:
+- Tools and platforms:
+- Languages (spoken and written):
 
 ## Experience
 
 ### Role — Organization
 
 - Dates:
-- Responsibilities and measurable outcomes:
+- Location and work arrangement:
+- Responsibilities:
+- Measurable outcomes:
+- Evidence I can explain in an interview:
+
+### Role — Organization
+
+- Dates:
+- Location and work arrangement:
+- Responsibilities:
+- Measurable outcomes:
+- Evidence I can explain in an interview:
 
 ## Education and certifications
 
 -
+
+## Projects, volunteering, or work samples
+
+-
+
+## Application answer bank
+
+> Use these answers only when they are true. Do not guess legal, eligibility, salary, or consent answers on a form.
+
+- Notice period:
+- Earliest start date:
+- Work authorization and location:
+- Relocation:
+- Salary expectations:
+- Why this role family:
+- Why this employer (customize per application):
+- How I heard about the role:
+- References (ask permission before sharing):
+- Preferred name / pronouns (optional):
 
 ## Application checklist
 
 - [ ] Tailor resume to the role
 - [ ] Verify employer and official application URL
 - [ ] Review the job requirements
-- [ ] Save the application and follow-up date in your private tracker
+- [ ] Check the role is still open and remote eligibility is clear
+- [ ] Save the application and follow-up date in my private tracker
+- [ ] Confirm no personal data or secrets are staged for a public commit

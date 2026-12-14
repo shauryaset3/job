@@ -1,24 +1,45 @@
 # Personal job-search data: keep completed files local
 /profile.md
 /applications.csv
+/outreach.csv
 /resume*
+/cv*
 /cover-letter*
+/cover-letters/
+/resumes/
+/job-queue.csv
+/job-queue.md
+/weekly-review.md
+/interview-prep.md
 
 # Credentials and local configuration
 .env
 .env.*
 !.env.example
+/automation/config.json
 
 # Dependencies, logs, and generated files
 node_modules/
 npm-debug.log*
 *.log
+/automation/.cache/
 application_log.json
+application_followups.json
+MASTER_APPLICATIONS_TRACKER.json
 
-# Browser profiles and caches
+# Browser profiles, sessions, and local screenshots
 .*chrome-profile*
 *.chrome-profile*
-Default/
+.*brave-profile*
+*.brave-profile*
+.*edge-profile*
+*.edge-profile*
+.test-*
+/Default/
+/screenshots/
+cookies*.json
+*storage-state*.json
+/playwright/.auth/
 
 # Python environments and generated files
 __pycache__/
