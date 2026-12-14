@@ -6,7 +6,7 @@ This repository is a community resource, not a recruiter or employer. Listings a
 
 ## Get started
 
-1. Use **Use this template** on GitHub to create your own copy, or download the repository.
+1. Fork this repository on GitHub to make your own copy, or download the repository.
 2. Copy `templates/profile-template.md` to `profile.md` and fill it in on your computer. `profile.md` is ignored by Git so your personal details are not included in commits by default.
 3. Copy `templates/application-tracker.csv` to `applications.csv` and record opportunities and follow-ups.
 4. Browse the repository's **Issues** for job postings. Check the listing date and follow its official application link.
