@@ -1,0 +1,90 @@
+name: Job Posting
+description: Share a job opening with a direct employer application link
+title: "[JOB] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share only information intended for public posting. Verify the official application link before submitting. Do not include personal data about applicants.
+  - type: input
+    id: role
+    attributes:
+      label: Job title
+      placeholder: Customer Support Specialist
+    validations:
+      required: true
+  - type: input
+    id: employer
+    attributes:
+      label: Employer
+      placeholder: Organization name
+    validations:
+      required: true
+  - type: input
+    id: employer-site
+    attributes:
+      label: Employer website or official careers page
+      placeholder: https://example.com/careers
+    validations:
+      required: true
+  - type: dropdown
+    id: employment-type
+    attributes:
+      label: Employment type
+      options:
+        - Full-time
+        - Part-time
+        - Contract
+        - Internship
+        - Temporary
+        - Freelance
+    validations:
+      required: true
+  - type: dropdown
+    id: work-arrangement
+    attributes:
+      label: Work arrangement
+      options:
+        - Remote
+        - Hybrid
+        - On-site
+        - Not specified
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location or eligible countries
+      placeholder: Remote - eligible countries listed by employer
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Role summary and requirements
+      description: Include key responsibilities, qualifications, and compensation if available.
+      placeholder: Describe the role and what applicants should know.
+    validations:
+      required: true
+  - type: input
+    id: application-url
+    attributes:
+      label: Direct application URL
+      placeholder: https://example.com/careers/role
+    validations:
+      required: true
+  - type: input
+    id: posted-date
+    attributes:
+      label: Date checked
+      description: When did you last confirm the role and application link were available?
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Application deadline (if known)
+      placeholder: YYYY-MM-DD
+    validations:
+      required: false

@@ -1,0 +1,28 @@
+# Personal job-search data: keep completed files local
+/profile.md
+/applications.csv
+/resume*
+/cover-letter*
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies, logs, and generated files
+node_modules/
+npm-debug.log*
+*.log
+application_log.json
+
+# Browser profiles and caches
+.*chrome-profile*
+*.chrome-profile*
+Default/
+
+# Python environments and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ENV/
